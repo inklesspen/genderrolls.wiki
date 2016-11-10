@@ -2,7 +2,7 @@
 
 * `gender roll`
 * `genderqueer roll`, `gender queer roll`, `enby roll`: excludes "Cis"
-* `transfemme roll`, `transfeminine roll`, <s>`fenby roll`</s>: adds "Self-Rescuing", excludes masculine terms.
+* `transfemme roll`, `transfeminine roll`, `fenby roll`: adds "Self-Rescuing", excludes masculine terms.
 * `transmasc roll`, `transmasculine roll`, `enbro roll`: excludes feminine terms
 
 # List of modifiers
